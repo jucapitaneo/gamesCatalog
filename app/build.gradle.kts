@@ -1,6 +1,4 @@
 plugins {
-    alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("kotlin-kapt")
@@ -20,6 +18,7 @@ android {
         // Opcional: você pode injetar a key aqui via BuildConfig (mostro alternativa abaixo)
         buildConfigField("String", "RAWG_API_KEY", "\"b242ebe3efe148b9a93748c1a5794fda\"")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
     }
 
     buildTypes {
@@ -40,6 +39,7 @@ android {
     }
     buildFeatures {
         viewBinding = true
+        buildConfig = true // <--- Habilite isso
     }
 }
 

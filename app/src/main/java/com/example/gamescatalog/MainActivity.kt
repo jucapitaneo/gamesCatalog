@@ -10,7 +10,7 @@ import android.content.Intent
 import android.widget.EditText
 import android.widget.Toast
 
-class LoginActivity : AppCompatActivity() {
+class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)

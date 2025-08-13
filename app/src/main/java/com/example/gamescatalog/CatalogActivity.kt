@@ -5,6 +5,7 @@ import android.view.View
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
+import com.example.gamescatalog.BuildConfig
 import androidx.recyclerview.widget.GridLayoutManager
 import com.example.gamescatalog.databinding.ActivityCatalogBinding
 import com.example.gamescatalog.network.RawgClient
