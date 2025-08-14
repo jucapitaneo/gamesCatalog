@@ -13,3 +13,6 @@ data class Genre(
     val id: Int,
     val name: String
 )
+
+//Aqui é representado um jogo individualmente, com suas propriedades como id,
+// nome, data de lançamento, imagem de fundo, classificação e gêneros.

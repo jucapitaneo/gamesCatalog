@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
-
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
@@ -28,3 +27,7 @@
     </application>
 
 </manifest>
+
+    <!-- Esse documento é o manifesto do aplicativo, que define as permissões,
+        atividades e outras configurações essenciais. Aqui esta a permissao para internet
+        e declaracao do main e catalog-->

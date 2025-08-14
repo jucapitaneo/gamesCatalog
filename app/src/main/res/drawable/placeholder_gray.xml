@@ -3,3 +3,5 @@
     <solid android:color="#DDDDDD"/>
     <corners android:radius="12dp"/>
 </shape>
+
+    <!-- Drawable temporario para quando a imagem nao carregar-->

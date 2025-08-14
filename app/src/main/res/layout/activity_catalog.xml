@@ -24,7 +24,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <!-- E-mail (pill) -->
+    <!-- E-mail -->
     <TextView
         android:id="@+id/tvEmail"
         android:layout_width="wrap_content"

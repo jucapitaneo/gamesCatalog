@@ -39,7 +39,7 @@ android {
     }
     buildFeatures {
         viewBinding = true
-        buildConfig = true // <--- Habilite isso
+        buildConfig = true
     }
 }
 

@@ -47,3 +47,6 @@ class GameAdapter : RecyclerView.Adapter<GameAdapter.VH>() {
 
     override fun getItemCount() = items.size
 }
+// Adapter para exibir a lista de jogos no RecyclerView
+// Utiliza Glide para carregar imagens de fundo e exibir informações como título, gênero e classificação
+

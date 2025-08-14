@@ -6,3 +6,5 @@ data class GameResponse(
     val previous: String?,
     val results: List<Game>
 )
+
+//Aqui esta a resposta da API que contém a contagem total de jogos

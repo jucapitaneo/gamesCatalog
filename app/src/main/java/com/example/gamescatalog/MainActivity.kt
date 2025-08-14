@@ -31,3 +31,4 @@ class MainActivity : AppCompatActivity() {
         }
     }
 }
+// Esta é a atividade principal que exibe o formulário de login

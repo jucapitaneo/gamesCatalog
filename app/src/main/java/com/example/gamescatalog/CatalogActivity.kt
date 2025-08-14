@@ -5,7 +5,6 @@ import android.view.View
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
-import com.example.gamescatalog.BuildConfig
 import androidx.recyclerview.widget.GridLayoutManager
 import com.example.gamescatalog.databinding.ActivityCatalogBinding
 import com.example.gamescatalog.network.RawgClient
@@ -26,11 +25,11 @@ class CatalogActivity : AppCompatActivity() {
         val email = intent.getStringExtra("USER_EMAIL") ?: ""
         binding.tvEmail.text = email
 
-        // Grid com 2 colunas (igual ao protótipo)
+        // Grid com 2 colunas
         binding.rvGames.layoutManager = GridLayoutManager(this, 2)
         binding.rvGames.adapter = adapter
 
-        // Carrega exatamente 12 jogos
+        // Carrega 12 jogos
         fetchGames()
     }
 
@@ -40,7 +39,7 @@ class CatalogActivity : AppCompatActivity() {
         lifecycleScope.launch {
             try {
                 val response = RawgClient.api.getGames(
-                    apiKey = BuildConfig.RAWG_API_KEY,
+                    apiKey = "b242ebe3efe148b9a93748c1a5794fda",
                     pageSize = 12,
                     ordering = "-rating"
                 )
@@ -53,3 +52,4 @@ class CatalogActivity : AppCompatActivity() {
         }
     }
 }
+// Esta é a atividade principal do catálogo de jogos, onde exibimos uma lista de jogos

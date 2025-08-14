@@ -24,3 +24,4 @@ object RawgClient {
             .create(RawgApiService::class.java)
     }
 }
+//Aqui estamos configurando o cliente Retrofit para se comunicar com a API Rawg.
